@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/01_livro_autor/01_livro_autor.iml" filepath="$PROJECT_DIR$/01_livro_autor/01_livro_autor.iml" />
+      <module fileurl="file://$PROJECT_DIR$/02_computador_processador/02_computador_processador.iml" filepath="$PROJECT_DIR$/02_computador_processador/02_computador_processador.iml" />
+      <module fileurl="file://$PROJECT_DIR$/03_escola_diretor/03_escola_diretor.iml" filepath="$PROJECT_DIR$/03_escola_diretor/03_escola_diretor.iml" />
+      <module fileurl="file://$PROJECT_DIR$/04_contaBancaria_cliente/04_contaBancaria_cliente.iml" filepath="$PROJECT_DIR$/04_contaBancaria_cliente/04_contaBancaria_cliente.iml" />
+      <module fileurl="file://$PROJECT_DIR$/05_celular_bateria/05_celular_bateria.iml" filepath="$PROJECT_DIR$/05_celular_bateria/05_celular_bateria.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TDE-listaExercicios_03.iml" filepath="$PROJECT_DIR$/TDE-listaExercicios_03.iml" />
+    </modules>
+  </component>
+</project>
